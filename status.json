@@ -1,1 +1,1 @@
-{"source": "itaipeiparking", "updated": "2026-12-18 16:20", "live": true, "good": 3, "total": 6, "carTotal": 293, "carAvail": 0, "motorTotal": 28, "motorAvail": 3, "hcAvail": 0, "pgAvail": 0, "hmAvail": -9, "nearby": {"TPE1259": 2, "TPE1810": 31}, "builtAt": "2026-12-18 16:20:54"}
+{"source": "itaipeiparking", "updated": "2026-12-18 23:07", "live": true, "good": 3, "total": 6, "carTotal": 293, "carAvail": 59, "motorTotal": 28, "motorAvail": 6, "hcAvail": 0, "pgAvail": 0, "hmAvail": -9, "nearby": {"TPE1259": 1, "TPE1810": 135}, "builtAt": "2026-12-18 23:08:01"}
